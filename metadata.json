@@ -1,0 +1,6 @@
+{
+  "name": "Sphara",
+  "description": "Stage 1 AI-powered scam detection, deepfake verification, and digital safety companion for non-tech-savvy users.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
